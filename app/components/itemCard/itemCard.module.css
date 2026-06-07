@@ -1,0 +1,44 @@
+.container {
+  background-color: #f5f5f5;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.titleRow {
+ display: flex;
+ flex-direction: row;
+ justify-content: space-between;
+ align-items: center;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.amount {
+  color: #5e5e5e;
+  font-size: 12px;
+}
+
+.memberSectionWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px 0px;
+}
+
+.heading {
+  font-size: 8px;
+}
+
+.username {
+  font-size: 10px;
+}
+
+.memberList {
+  display: flex;
+  gap: 4px;
+}

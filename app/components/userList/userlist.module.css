@@ -1,0 +1,29 @@
+
+.userList{
+  list-style: none;
+  padding: 0px;
+  margin: 0px;
+  font-size: 12px;
+
+  li {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  button {
+    font-family: IBM plex mono;
+    letter-spacing: 5%;
+    margin: 0px;
+    padding: 0px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    color: #888888;
+  }
+
+  .disabledButton {
+    color: red;
+  }
+}

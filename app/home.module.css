@@ -1,0 +1,20 @@
+.wrapper {
+  margin-top: 44px;
+}
+
+.subHeading {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0px;
+}
+
+.listWrapper{
+  margin-top: 24px;
+}
+
+.headingWrapper{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}

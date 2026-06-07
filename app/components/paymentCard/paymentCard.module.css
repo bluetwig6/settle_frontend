@@ -1,0 +1,46 @@
+.linkWrapper {
+  text-decoration: none;
+  color: initial;
+}
+
+.container {
+  padding: 6px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: #71DFF3;
+}
+
+.headingRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.heading {
+  margin: 0px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.totalAmount {
+  font-size: 12px;
+}
+
+.splitWrapper {
+  font-size: 10px;
+  display:  flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.colWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.involvementWrapper {
+  color: #878484;
+}

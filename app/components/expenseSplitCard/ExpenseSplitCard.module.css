@@ -1,0 +1,13 @@
+.wrapper {
+  display: flex;
+  font-size: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 12px;
+}
+
+.userSection {
+  display: flex;
+  align-items: center;
+  gap: 4px ;
+}

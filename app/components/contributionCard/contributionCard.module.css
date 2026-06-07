@@ -1,0 +1,53 @@
+.container {
+  background-color: #DEDEDE;
+  padding: 6px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.titleRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.userBlock {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.user {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.paid{ 
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.amount {
+  font-size: 12px;
+}
+
+.memberSectionWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px 0px;
+}
+
+.heading {
+  font-size: 8px;
+}
+
+.username {
+  font-size: 10px;
+}
+
+.memberList {
+  display: flex;
+  gap: 4px;
+}
