@@ -308,7 +308,8 @@ export type itemType = {
 }
 
 export type itemCardPropType = {
-  item: itemType
+  item: itemType,
+  handleDelete: (id: number, title:string) => null | void
 }
 
 export type contributionType = {

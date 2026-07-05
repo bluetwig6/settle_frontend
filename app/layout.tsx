@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
+import { ModalProvider } from "./providers/modalProvider";
 
 const imbPlexMono = IBM_Plex_Mono({
   variable: "--font-IBM-plex-mono",
@@ -23,7 +24,11 @@ export default function RootLayout({
       lang="en"
       className={`${imbPlexMono.className}`}
     >
-      <body className="">{children}</body>
+      <body className="">
+        <ModalProvider>
+          {children}
+        </ModalProvider>
+      </body>
     </html>
   );
 }

@@ -5,7 +5,6 @@ import { redirect } from "next/navigation";
 import { getExpense } from "@/app/actions/expense";
 import Link from "next/link";
 import { LargeButton } from "@/app/components/largeButton/largeButton";
-import { ItemCard } from "@/app/components/itemCard/itemCard";
 import { ItemList } from "@/app/components/layout/itemList/itemList";
 import { ContributionList } from "@/app/components/layout/contributionList/contributionList";
 import { ContributionCard } from "@/app/components/contributionCard/contributionCard";
@@ -60,8 +59,7 @@ export default async function ExpensePage({ params }: {
           <ContributionList>
             {response.expense.contributions.map((contribution) => <ContributionCard key={contribution.id} contribution={contribution}></ContributionCard>)}
           </ContributionList>
-          <ItemList>
-            {response.expense.items.map((item) => <ItemCard key={item.id} item={item}></ItemCard>)}
+          <ItemList items={response.expense.items}>
           </ItemList>
         </div>
         <Link href={`./${expenseId}/add-item`}>
@@ -72,6 +70,5 @@ export default async function ExpensePage({ params }: {
         </Link>
       </main>
     </>
-
   )
 }
